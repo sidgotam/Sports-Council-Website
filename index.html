@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Council - REC Ambedkar Nagar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="min-h-screen bg-gray-50 text-gray-800">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="navbar-content">
+                    <div class="navbar-logo">
+                        <h1 class="logo-text">Sports Council</h1>
+                     </div>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="desktop-menu">
+                        <button onclick="scrollToSection('home')" class="nav-button">Home</button>
+                        <button onclick="scrollToSection('about')" class="nav-button">About</button>
+                        <button onclick="scrollToSection('leadership')" class="nav-button">Leadership</button>
+                        <button onclick="scrollToSection('team')" class="nav-button">Team</button>
+                        <button onclick="scrollToSection('techno-week')" class="nav-button">Techno Week</button>
+                        <button onclick="scrollToSection('achievements')" class="nav-button">Achievements</button>
+                        <button onclick="scrollToSection('gallery')" class="nav-button">Gallery</button>
+                        <button onclick="scrollToSection('notifications')" class="nav-button">Notifications</button>
+                        <button onclick="scrollToSection('contact')" class="nav-button">Contact</button>
+                    </div>
+                    
+                    <!-- Mobile menu button -->
+                    <div class="mobile-menu-button">
+                        <button id="toggle-menu" class="menu-button">
+                            <i class="fas fa-bars" id="menu-icon"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu hidden">
+                <button onclick="scrollToSection('home')" class="mobile-nav-button">Home</button>
+                <button onclick="scrollToSection('about')" class="mobile-nav-button">About</button>
+                <button onclick="scrollToSection('leadership')" class="mobile-nav-button">Leadership</button>
+                <button onclick="scrollToSection('team')" class="mobile-nav-button">Team</button>
+                <button onclick="scrollToSection('techno-week')" class="mobile-nav-button">Techno Week</button>
+                <button onclick="scrollToSection('achievements')" class="mobile-nav-button">Achievements</button>
+                <button onclick="scrollToSection('gallery')" class="mobile-nav-button">Gallery</button>
+                <button onclick="scrollToSection('notifications')" class="mobile-nav-button">Notifications</button>
+                <button onclick="scrollToSection('contact')" class="mobile-nav-button">Contact</button>
+            </div>
+        </nav>
+
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-background">
+                <img src="DARE TO DREAM.png" alt="" width="100%" height="100%">
+            </div>
+            <div class="header-container">
+                <div class="header-content">
+                    <div class="header-text">
+                        <h1 class="header-title">Sports Council</h1>
+                        <p class="header-subtitle">Rajkiya Engineering College, Ambedkar Nagar</p>
+                        <button onclick="scrollToSection('about')" class="header-button">Learn More About Us</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Home Section -->
+        <section id="home" class="home-section">
+            <div class="section-center">
+                <h2 class="section-title">Welcome to the Sports Council REC Ambedkar Nagar</h2>
+                <p class="section-description">
+                    We are committed to promoting athletic excellence and sportsmanship across campus. Our council organizes tournaments, 
+                    provides training to teams, and represents our college in various inter-college competitions throughout the year.
+                </p>
+                <div class="button-group">
+                    <button onclick="scrollToSection('about')" class="primary-button">About Us</button>
+                    <button onclick="scrollToSection('leadership')" class="primary-button">Our Leadership</button>
+                    <button onclick="scrollToSection('achievements')" class="outline-button">Our Achievements</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (New) -->
+        <section id="about" class="about-section">
+            <div class="section-center">
+                <h2 class="section-title">About Sports Council</h2>
+                <p class="section-subtitle">Building champions through athletic excellence and sportsmanship</p>
+            </div>
+            <div class="about-container">
+                <div class="about-text">
+                    <div class="scrollable-content">
+                        <p>The Sports Council of Rajkiya Engineering College, Ambedkar Nagar was established to promote sports culture and physical fitness among students. We believe that sports are not just games but a way of life that instills discipline, teamwork, and leadership qualities.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p>To develop a vibrant sports culture that nurtures talent, builds character, and creates well-rounded individuals through athletic excellence and sportsmanship.</p>
+                        
+                        <h3>Our Vision</h3>
+                        <p>To establish REC Ambedkar Nagar as a center of excellence in collegiate sports and physical education, recognized for its competitive teams, inclusive programs, and holistic approach to student development.</p>
+                        
+                        <h3>Our Objectives</h3>
+                        <ul>
+                            <li>Organize regular sports events and tournaments to discover and nurture talent</li>
+                            <li>Provide quality coaching and training facilities for various sports</li>
+                            <li>Represent REC Ambedkar Nagar in inter-college competitions</li>
+                            <li>Promote physical fitness and healthy lifestyle among students</li>
+                            <li>Develop leadership skills and team spirit through sports activities</li>
+                            <li>Create a platform for students to showcase their athletic abilities</li>
+                        </ul>
+                        
+                        <h3>Sports Facilities</h3>
+                        <p>Our college boasts state-of-the-art sports facilities including:</p>
+                        <ul>
+                            <li>Cricket ground with practice nets</li>
+                            <li>Football field</li>
+                            <li>Volleyball courts outdoor</li>
+                            <li>Basketball court</li>
+                            <li>Badminton courts</li>
+                            <li>Table Tennis hall</li>
+                            <li>Fully equipped gymnasium</li>
+                            
+                        </ul>
+                        
+                        <h3>Annual Events</h3>
+                        <p>Throughout the academic year, the Sports Council organizes various events including:</p>
+                        <ul>
+                            <li>Techno Week - Inter-departmental sports extravaganza</li>
+                            <li>Fresher's Tournament - For first-year students</li>
+                            <li>Alumni Sports Meet - Connecting past and present athletes</li>
+                            <li>REC Premier League - Cricket leagues</li>
+                            <li>Annual Sports Day - Celebrating sports excellence</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="team.jpg" alt="Sports Council Team" class="about-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Section (Updated with scrollable content) -->
+        <section id="leadership" class="leadership-section">
+            <div class="section-center">
+                <h2 class="section-title">Our Leadership</h2>
+                <p class="section-subtitle">Guiding the sports activities at REC Ambedkar Nagar</p>
+            </div>
+
+            <div class="leadership-container" id="leadership-container">
+                <!-- Leadership cards will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <!-- Team Section (Updated with scrollable content) -->
+        <section id="team" class="team-section">
+            <div class="section-center">
+                <h2 class="section-title">Our Team</h2>
+                <p class="section-subtitle">The dedicated members behind the Sports Council</p>
+            </div>
+
+            <div class="team-container" id="team-container">
+                <!-- Team members will be dynamically inserted here -->
+                 
+                <div id="member-modal" class="modal hidden">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3 id="member-modal-title" class="modal-title"></h3>
+                            <button onclick="closeMemberDetails()" class="close-button">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body" id="leader-modal-body">
+                            <img id="leader-modal-image" class="leader-modal-image" alt="Leader Image">
+                            <p id="leader-modal-quote" class="leader-modal-quote"></p>
+                            <p id="leader-modal-about" class="leader-modal-quote"></p>
+                            <div class="member-modal-contact">
+                              <a id="leader-instagram" class="member-contact-item" target="_blank">
+                                <span class="member-contact-icon">📸</span><span>Instagram</span>
+                              </a>
+                            </div>
+                          </div>
+                          
+                        <div class="modal-footer">
+                            <button onclick="closeMemberDetails()" class="primary-button">Close</button>
+                        </div>
+                    </div>
+                </div>
+        
+            </div>
+        </section>
+
+        <!-- Leader Message Modal (Updated with scrollable content) -->
+        <div id="leader-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="leader-modal-title" class="modal-title"></h3>
+                    <button onclick="closeLeaderMessage()" class="close-button">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body" id="leader-modal-body">
+                    <img id="leader-modal-image" class="leader-modal-image" alt="leader Image">
+                    <p id="leader-modal-quote" class="leader-modal-role"></p>
+                    <p id="leader-modal-about" class="leader-modal-bio"></p>
+                    <div id="leader-modal-contact" class="leader-modal-contact">
+                      <a id="leader-instagram" class="leader-contact-item" target="_blank">
+                        <span class="leader-contact-icon">📸</span><span>Instagram</span>
+                      </a>
+                      <a id="leader-email" class="leader-contact-item">
+                        <span class="leader-contact-icon">✉️</span><span>Email</span>
+                      </a>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button onclick="closeLeaderMessage()" class="primary-button">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Member Details Modal (Updated with scrollable content) -->
+        <div id="member-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="member-modal-title" class="modal-title"></h3>
+                    <button onclick="closeMemberDetails()" class="close-button">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body" id="member-modal-body">
+                    <img id="member-modal-image" class="member-modal-image" alt="Member Image">
+                    <p id="member-modal-role" class="member-modal-role"></p>
+                    <p id="member-modal-bio" class="member-modal-bio"></p>
+                    <div id="member-modal-contact" class="member-modal-contact">
+                      <a id="member-instagram" class="member-contact-item" target="_blank">
+                        <span class="member-contact-icon">📸</span><span>Instagram</span>
+                      </a>
+                      <a id="member-email" class="member-contact-item">
+                        <span class="member-contact-icon">✉️</span><span>Email</span>
+                      </a>
+                    </div>
+                  </div>
+                  
+                <div class="modal-footer">
+                    <button onclick="closeMemberDetails()" class="primary-button">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Techno Week Section -->
+        <section id="techno-week" class="techno-week-section">
+            <div class="techno-week-container">
+                <div class="section-center">
+                    <h2 class="section-title-light">Techno Week</h2>
+                    <p class="section-subtitle-light">Annual Inter-Department Sports Competition</p>
+                </div>
+                
+                <p class="techno-week-description">
+                    Techno Week is the annual sports celebration of REC Ambedkar Nagar, organized with great enthusiasm and spirit. Held over the course of one full week, this event brings together students from all branches to compete across a wide range of sports and games, showcasing their skills, teamwork, and sportsmanship. What makes Techno Week even more special is the involvement of our esteemed alumni, who are invited to witness the energy of the current generation and reconnect with the campus. It’s not just a competition—it's a tradition that celebrates unity, talent, and the ever-growing sports culture of our college.
+
+
+                </p>
+                
+                <div class="techno-leagues">
+                    <h3 class="techno-leagues-title">Tecnocrats Leagues</h3>
+                    <p class="techno-leagues-description">
+                        The highlight of Techno Week are our prestigious Tecnocrats Leagues featuring:
+                    </p>
+                    <ul class="leagues-list">
+                        <li>Tecnocrats Volleyball League</li>
+                        <li>Tecnocrats Cricket League</li>
+                        <li>Tecnocrats Football League</li>
+                        <li>Tecnocrats Basketball League</li>
+                        <li>Tecnocrats Carrom League</li>
+                        <li>Tecnocrats Table Tennis League</li>
+                    </ul>
+
+                    <div class="league-structure">
+                        <h4 class="league-structure-title">League Structure</h4>
+                        <p class="league-structure-text">
+                            Each league follows a unique structure where:
+                        </p>
+                        <ul class="structure-details">
+                            <li>Four captains are selected from 3rd year students based on their skill level</li>
+                            <li>Four mentors from 4th year guide these captains</li>
+                            <li>Player auctions are conducted to form balanced teams</li>
+                            <li>College alumni are invited to participate and mentor current students</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="techno-week-date">
+                    <p>Next Techno Week: 17th to 25th April 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section">
+            <div class="section-center">
+                <h2 class="section-title">Achievements</h2>
+                <p class="section-subtitle">Our recent gold medals and victories</p>
+            </div>
+            
+            <div class="achievements-container">
+                <div class="achievement-card">
+                    <div class="medal-badge">
+                        <span class="medal-text">1st</span>
+                    </div>
+                    <h3 class="achievement-title">Girls Volleyball</h3>
+                    <p class="achievement-subtitle">Zonal Championship</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="medal-badge">
+                        <span class="medal-text">1st</span>
+                    </div>
+                    <h3 class="achievement-title">Boys Volleyball</h3>
+                    <p class="achievement-subtitle">TVARAN Fest 2025</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="medal-badge">
+                        <span class="medal-text">1st</span>
+                    </div>
+                    <h3 class="achievement-title">Boys Basketball</h3>
+                    <p class="achievement-subtitle">IIIT Allahabad Tournament</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery (Enhanced) -->
+        <section id="gallery" class="gallery-section">
+            <div class="section-center">
+                <h2 class="section-title">Photo Gallery</h2>
+                <p class="section-subtitle">Capturing memorable moments from our sports events</p>
+                <!-- <div class="gallery-login-container">
+                    <button onclick="showLoginModal()" class="upload-button">
+                        <i class="fas fa-upload"></i> Upload Photos
+                        
+                    </button>
+                </div> -->
+                <section class="gallery-section">
+                    <!-- <h2>Gallery</h2> -->
+                    <div class="gallery-grid">
+                      <!-- Add your images here -->
+                       <img src="img1.jpg" alt="Gallery Image 2" class="gallery-img" />
+                      <img src="Img2.jpg" alt="Gallery Image 2" class="gallery-img" />
+                      <img src="Img3.jpg" alt="Gallery Image 3" class="gallery-img" />
+                      <img src="Img4.jpg" alt="Gallery Image 4" class="gallery-img" />
+                      <img src="Img5.jpg" alt="Gallery Image 4" class="gallery-img" />
+                      <img src="Img6.jpg" alt="Gallery Image 4" class="gallery-img" />
+                      <img src="Img7.jpg" alt="Gallery Image 4" class="gallery-img" />
+                      <img src="Img8.jpg" alt="Gallery Image 4" class="gallery-img" />
+                      <img src="Img9.jpg" alt="Gallery Image 4" class="gallery-img" />
+                      <img src="Img10.jpg" alt="Gallery Image 4" class="gallery-img" />
+
+                    </div>
+                  </section>
+                
+                  <!-- Lightbox -->
+                  <div id="lightbox" class="lightbox">
+                    <span class="close">&times;</span>
+                    <img class="lightbox-content" id="lightbox-img" />
+                  </div>
+          
+            </div>
+            
+            <div class="gallery-container" id="gallery-container">
+                <!-- Gallery images will be dynamically inserted here -->
+            </div>
+            
+            <!-- Gallery Modal -->
+            <div id="gallery-modal" class="modal hidden"><div class="form-group">
+                <label for="uploader-name">Your Name</label>
+                <input type="text" id="uploader-name" name="uploader-name" required>
+              </div>
+              <div class="form-group">
+                <label for="uploader-email">Your Email</label>
+                <input type="email" id="uploader-email" name="uploader-email" required>
+              </div>
+              
+                <div class="modal-content gallery-modal-content">
+                    <div class="modal-header">
+                        <h3 id="gallery-modal-title" class="modal-title">Photo Gallery</h3>
+                        <button onclick="closeGalleryModal()" class="close-button">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body" id="gallery-modal-body">
+                        <!-- Full size image will be shown here -->
+                    </div>
+                    <div class="modal-footer gallery-modal-footer">
+                        <button onclick="prevImage()" class="gallery-nav-button">
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        <span id="image-counter" class="image-counter">Image 1 of 12</span>
+                        <button onclick="nextImage()" class="gallery-nav-button">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Login Modal for Gallery Uploads -->
+            <!-- <div id="login-modal" class="modal hidden">
+                <div class="modal-content login-modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">Admin Login</h3>
+                        <button onclick="closeLoginModal()" class="close-button">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="login-form" class="login-form">
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" name="username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" required>
+                            </div>
+                            <p id="login-error" class="login-error hidden">Invalid username or password. Please try again.</p>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button onclick="closeLoginModal()" class="outline-button">Cancel</button>
+                        <button onclick="validateLogin()" class="primary-button">Login</button>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Upload Modal (after successful login) -->
+            <div id="upload-modal" class="modal hidden">
+                <div class="modal-content upload-modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">Upload Photos</h3>
+                        <button onclick="closeUploadModal()" class="close-button">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="upload-form" class="upload-form">
+                            <div class="form-group">
+                                <label for="photo-title">Photo Title</label>
+                                <input type="text" id="photo-title" name="photo-title" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="photo-description">Description</label>
+                                <textarea id="photo-description" name="photo-description" rows="3"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="photo-file">Upload Image</label>
+                                <input type="file" id="photo-file" name="photo-file" accept="image/*" required>
+                            </div>
+                            <div class="photo-preview" id="photo-preview">
+                                <img id="preview-image" class="preview-image hidden" alt="Preview">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button onclick="closeUploadModal()" class="outline-button">Cancel</button>
+                        <button onclick="uploadPhoto()" class="primary-button">Upload</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notifications Section (New) -->
+        <section id="notifications" class="notifications-section">
+            <div class="section-center">
+                <h2 class="section-title">Notifications</h2>
+                <p class="section-subtitle">Stay updated with the latest news and announcements</p>
+            </div>
+            
+            <div class="notifications-container">
+                <div class="notification-card new">
+                    <div class="notification-date">April 5, 2025</div>
+                    <h3 class="notification-title">📢 Announcement: Athletics Event Inclusion 🏃‍♂️🏃‍♀️</h3>
+                    <p class="notification-body">We are excited to announce that Athletics events will now be included in the upcoming sports activities! 🏅
+
+                        All interested participants are requested to fill out the Google Form at the earliest to confirm their participation. Let's show our strength, speed, and spirit!</p>
+                    <a href="https://forms.gle/2acAbMLfTUHqK3am9" class="notification-link"  >
+                       More Details
+                    </a>
+                </div>
+                
+                <div class="notification-card">
+                    <div class="notification-date">March 28, 2025</div>
+                    <h3 class="notification-title">Winners of Volleyball</h3>
+                    <p class="notification-body">We are thrilled to announce that our Boys' Volleyball Team has emerged as the Champions of TVARAN 2025 at KNIT Sultanpur! 🔥💥
+
+                        Your hard work, dedication, and unstoppable energy on the court have brought glory to REC Ambedkar Nagar once again! 💛
+                        
+                        A big shoutout to the entire team and supporters who made this possible.
+                        We played. We conquered. We made it ours.</p>
+                    <a href="#" class="notification-link">View Results</a>
+                </div>
+                
+                <div class="notification-card">
+                    <div class="notification-date">March 15, 2025</div>
+                    <h3 class="notification-title">Sports Equipment Purchase</h3>
+                    <p class="notification-body">We are glad to inform you that the order for required sports items has been successfully placed. The items will be delivered soon and will be made available for practice and upcoming events.
+
+                        Thank you for your patience and continued support.
+                        Stay active, stay motivated! 💪.</p>
+                    <a href="final_merged_document.pdf" class="notification-link">Equipment List</a>
+                </div>
+                
+                <div class="notification-card">
+                    <div class="notification-date">February 20, 2025</div>
+                    <h3 class="notification-title">Techno Week 2025 Announced</h3>
+                    <p class="notification-body">We're excited to announce that Techno Week 2025 will be held from April 17 to 23, 2025. Mark your calendars for the biggest sporting event of the year!</p>
+                    <a href="SPORTS COUNCIL (8).pdf" class="notification-link">Event Schedule</a>
+                </div>
+            </div>
+            
+            <div class="notifications-admin">
+                <button onclick="showNotificationLoginModal()" class="primary-button">Admin Login</button>
+            </div>
+            
+            <!-- Notification Admin Login Modal -->
+            <div id="notification-login-modal" class="modal hidden">
+                <div class="modal-content login-modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">Notification Admin Login</h3>
+                        <button onclick="closeNotificationLoginModal()" class="close-button">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="notification-login-form" class="login-form">
+                            <div class="form-group">
+                                <label for="notification-username">Username</label>
+                                <input type="text" id="notification-username" name="notification-username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="notification-password">Password</label>
+                                <input type="password" id="notification-password" name="notification-password" required>
+                            </div>
+                            <p id="notification-login-error" class="login-error hidden">Invalid username or password. Please try again.</p>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button onclick="closeNotificationLoginModal()" class="outline-button">Cancel</button>
+                        <button onclick="validateNotificationLogin()" class="primary-button">Login</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Add Notification Modal -->
+            <div id="add-notification-modal" class="modal hidden">
+                <div class="modal-content notification-modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">Add New Notification</h3>
+                        <button onclick="closeAddNotificationModal()" class="close-button">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="add-notification-form" class="notification-form">
+                            <div class="form-group">
+                                <label for="notification-title-input">Title</label>
+                                <input type="text" id="notification-title-input" name="notification-title" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="notification-body-input">Content</label>
+                                <textarea id="notification-body-input" name="notification-body" rows="4" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="notification-link-text">Link Text (Optional)</label>
+                                <input type="text" id="notification-link-text" name="notification-link-text">
+                            </div>
+                            <div class="form-group">
+                                <label for="notification-link-url">Link URL (Optional)</label>
+                                <input type="url" id="notification-link-url" name="notification-link-url">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button onclick="closeAddNotificationModal()" class="outline-button">Cancel</button>
+                        <button onclick="addNotification()" class="primary-button">Publish</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <div class="section-center">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p class="section-subtitle">Reach out to the Sports Council</p>
+                </div>
+                
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <a href="https://instagram.com/rec_sports_council" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <h3 class="contact-label">Instagram</h3>
+                            <p class="contact-value">sports__council</p>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <a href="mailto:sports.council@recabn.ac.in" class="contact-link">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3 class="contact-label">Email</h3>
+                            <p class="contact-value">sports.council@recabn.ac.in</p>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <a href="tel:+919876543210" class="contact-link">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3 class="contact-label">Phone</h3>
+                            <p class="contact-value">+91 9336102868</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" >
+            <div class="footer-container"  >
+                <p>© 2025 Sports Council, REC Ambedkar Nagar. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
